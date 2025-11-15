@@ -4,7 +4,7 @@
 
 ## 🎮 在线试玩
 
-[点击这里开始游戏](https://你的用户名.github.io/贪吃蛇/)
+[点击这里开始游戏](https://vivian202511.github.io/snake-game/)
 
 ## ✨ 特性
 
@@ -36,7 +36,7 @@
 ### 方式二：本地运行
 1. 下载或克隆本项目
 ```bash
-git clone https://github.com/你的用户名/贪吃蛇.git
+git clone https://github.com/Vivian202511/snake-game.git
 ```
 
 2. 双击打开 `index.html` 文件即可开始游戏
@@ -136,4 +136,4 @@ MIT License - 自由使用和修改
 
 ⭐ 如果你喜欢这个项目，请给它一个星标！
 
-🎮 [立即开始游戏](https://你的用户名.github.io/贪吃蛇/)
+🎮 [立即开始游戏](https://vivian202511.github.io/snake-game/)
